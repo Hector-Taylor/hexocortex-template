@@ -1,0 +1,67 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor noise
+*.swp
+*.swo
+*~
+__pycache__/
+*.pyc
+
+# Obsidian machine-local state
+.obsidian/cache/
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.obsidian/hotkeys.json
+.obsidian/appearance.json
+.obsidian/graph.json
+.obsidian/backlink.json
+.obsidian/bookmarks.json
+.obsidian/templates.json
+.obsidian/types.json
+.obsidian/plugins/
+
+# Legacy area
+.legacy/
+
+# Temporary root capture lanes
+# Triage anything valuable into projects/<slug>/raw/ or projects/<slug>/work/.
+General_Inbox/
+Clippings/
+Untitled*.md
+Exact
+Agent contexts.md
+
+# Project raw inputs stay out of git
+projects/*/raw/**
+!projects/*/raw/.gitkeep
+!projects/*/raw/inbox/
+!projects/*/raw/inbox/.gitkeep
+!projects/*/raw/inbox/items/
+!projects/*/raw/inbox/items/.gitkeep
+!projects/*/raw/commonplace/
+!projects/*/raw/commonplace/.gitkeep
+!projects/*/raw/sources/
+!projects/*/raw/sources/.gitkeep
+!projects/demo-project/raw/sources/demo-source.md
+!projects/*/raw/assets/
+!projects/*/raw/assets/.gitkeep
+
+# Project extraction caches are local processing artifacts.
+projects/*/.cache/**
+!projects/*/.cache/
+!projects/*/.cache/text/
+!projects/*/.cache/text/.gitkeep
+!projects/*/.cache/metadata/
+!projects/*/.cache/metadata/.gitkeep
+!projects/*/.cache/reviews/
+!projects/*/.cache/reviews/*.gitkeep
+
+# Local scratch and automation noise
+.cache/
+.trash/
+Users/
+automations/launchd/*.plist
+automations/launchd/*.stdout.log
+automations/launchd/*.stderr.log
