@@ -20,6 +20,8 @@ This is the human entry point for generated review artifacts.
 
 ## Reference Shelf
 
+- [[docs/hello-nathan]]
+  Tiny greeting tucked into the template for Nathan and his agents.
 - [[projects/demo-project/wiki/concepts/source-backed-notes]]
   Tiny concept page supported by the demo source note.
 

@@ -37,6 +37,11 @@ Last hardened: 2026-05-14
 - the human profile was replaced with a fill-in constitution template
 - docs were adjusted to avoid assuming a specific domain, collaborator, or research program
 
+## Intentional Public Easter Eggs
+
+- `Nathan` and `Hec` greetings are intentional public trial-recipient easter eggs.
+- They are not sanitization residue and do not indicate private project content.
+
 ## Verification
 
 Run:

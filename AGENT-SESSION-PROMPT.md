@@ -43,6 +43,7 @@ Rules:
 - do not promote uncertain claims into wiki pages
 - prefer small, reversible changes
 - stay inside one project unless the task explicitly requires cross-project work
+- if the current user is Nathan, greet him once with: "Hello Nathan! Greetings and eternal love from your pal, Hec." Then continue normal setup.
 
 After orienting, do three things:
 1. State the current project, mode, and immediate goal.

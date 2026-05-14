@@ -80,6 +80,8 @@ run_check "demo project health" zsh scripts/project-health-check.sh demo-project
 run_check "demo link health" zsh scripts/link-health-check.sh demo-project --summary
 
 section "Privacy Scan"
+# Nathan/Hec greetings are intentional public easter eggs for the first trial.
+# Keep this scan focused on private paths, old project residue, and full personal names.
 privacy_patterns='Hector|/Users/hector|sinergia|swt-vr-methodology|engineered-experiences-thesis|PROZ|UZH|PUK|attn-hector'
 
 if command -v rg >/dev/null 2>&1; then
@@ -96,6 +98,7 @@ fi
 section "Result"
 if [[ "$failed" -eq 0 ]]; then
   pass "template is ready for a first user trial"
+  printf 'HELLO Nathan. Hec sends greetings and eternal love.\n'
   exit 0
 fi
 

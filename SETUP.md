@@ -62,6 +62,8 @@ Then run:
 
 ## 6. Ask An Agent To Help
 
+Small note for Nathan: if your agent finds [[docs/hello-nathan]], it has found the tiny greeting Hec hid for you.
+
 Use this prompt first:
 
 ```text

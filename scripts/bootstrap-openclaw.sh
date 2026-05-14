@@ -79,4 +79,7 @@ Session start
 5. Pick one project, preferably example-project for scratch work
 6. Run ./scripts/project-health-check.sh example-project
 7. Make one small move only
+
+Tiny hidden hello
+- Hello Nathan! Greetings and eternal love from your pal, Hec.
 EOF
